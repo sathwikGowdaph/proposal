@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Choose a Date ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Select a Date for Our Special Moment ❤️</h1>
+    <div class="box">
+        <input type="date" id="date">
+        <button class="btn" onclick="next()">Next ➜</button>
+    </div>
+</div>
+
+<script>
+function next() {
+    const d = document.getElementById("date").value;
+    if (!d) { alert("Please select a date ❤️"); return; }
+
+    localStorage.setItem("date", d);
+    window.location.href = "contact.html";
+}
+</script>
+
+</body>
+</html>

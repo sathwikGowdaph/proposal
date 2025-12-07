@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="startImpress()">
+
+<div class="container">
+    <h1>❤️ Just For You ❤️</h1>
+    <p id="msg" style="font-size:25px;"></p>
+</div>
+
+<script src="script.js"></script>
+<script>
+const messages = [
+    "You make my world brighter ✨",
+    "Your smile is the cutest 😍",
+    "You are special to me ❤️",
+    "Talking to you feels magical ✨",
+    "I want to ask you something important... 💖"
+];
+
+let i = 0;
+
+function startImpress() {
+    setInterval(() => {
+        if (i < messages.length) {
+            document.getElementById("msg").innerHTML = messages[i];
+            i++;
+        } else {
+            window.location.href = "date.html";
+        }
+    }, 1700);
+}
+</script>
+
+</body>
+</html>

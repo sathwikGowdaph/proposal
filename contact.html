@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Contact ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>How can I reach you? 💕</h1>
+
+    <div class="box">
+        <input type="text" id="contact" placeholder="Phone Number or Instagram ID">
+        <button class="btn" onclick="save()">Submit 💖</button>
+    </div>
+</div>
+
+<script>
+function save() {
+    const c = document.getElementById("contact").value;
+    if (!c.trim()) { alert("Please enter something 🌸"); return; }
+
+    localStorage.setItem("contact", c);
+    window.location.href = "congrats.html";
+}
+</script>
+
+</body>
+</html>

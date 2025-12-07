@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Yay! ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="launchConfetti()">
+
+<div class="container">
+    <h1>🎉 She Said YES! ❤️</h1>
+
+    <div class="box">
+        <p>Date Selected: <b id="d"></b></p>
+        <p>Contact: <b id="c"></b></p>
+        <button class="btn" onclick="window.location.href='loveletter.html'">Open Your Love Letter ❤️</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+document.getElementById("d").innerHTML = localStorage.getItem("date");
+document.getElementById("c").innerHTML = localStorage.getItem("contact");
+</script>
+
+</body>
+</html>
